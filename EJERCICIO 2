@@ -1,0 +1,34 @@
+Algoritmo sin_titulo
+	
+		
+		Definir num, i, j, divisores Como Entero
+		
+		Escribir "Ingrese un numero:"
+		Leer num
+		
+		i = 2
+		
+		Mientras i <= num Hacer
+			
+			divisores = 0
+			j = 1
+			
+			Mientras j <= i Hacer
+				
+				Si i/j = Trunc(i/j) Entonces
+					divisores = divisores + 1
+				FinSi			
+				j = j + 1
+			FinMientras
+			
+			Si divisores = 2 Entonces
+				Escribir i
+			FinSi
+			
+			i = i + 1
+			
+		FinMientras
+		
+
+FinAlgoritmo
+
