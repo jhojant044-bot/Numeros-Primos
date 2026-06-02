@@ -1,4 +1,4 @@
-Algoritmo sin_titulo
+Algoritmo numeros_primos
 	
 		
 		Definir num, i, j, divisores Como Entero
@@ -8,7 +8,7 @@ Algoritmo sin_titulo
 		
 		i = 2
 		
-		Mientras i <= num Hacer
+		Mientras i = num Hacer
 			
 			divisores = 0
 			j = 1
