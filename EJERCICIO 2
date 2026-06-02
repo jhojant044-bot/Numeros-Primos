@@ -13,7 +13,7 @@ Algoritmo numeros_primos
 			divisores = 0
 			j = 1
 			
-			Mientras j <= i Hacer
+			Mientras j = i Hacer
 				
 				Si i/j = Trunc(i/j) Entonces
 					divisores = divisores + 1
